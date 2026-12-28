@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estudio de Producción Musical — Catálogo y Gestión Empresarial</title>
+
+    <!-- Meta Tags SEO Básicos -->
+    <meta name="description"
+        content="Presentación corporativa y sistema de gestión de inventario de pistas para productor musical de alto perfil. Catálogo interactivo, fichas técnicas, preescucha Web Audio y licenciamiento empresarial.">
+    <meta name="keywords"
+        content="productor musical, catálogo de pistas, gestión de inventario musical, licenciamiento musical, beats, producción ejecutiva, audio, HTML5, CSS3, JavaScript">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Camilo Andrés Rodríguez Vargas">
+
+    <link rel="shortcut icon" href="img/sena.ico" type="image/x-icon">
+    <!-- Reemplaza esta URL al desplegar en GitHub Pages / Netlify -->
+    <link rel="canonical" href="https://camilorv21.github.io/HTML/">
+
+    <!-- Meta Tags Redes Sociales (Open Graph & Twitter Cards) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Catálogo & Gestión | Producción Musical Ejecutiva">
+    <meta property="og:title" content="Organización y Catálogo de Pistas | Productor Musical">
+    <meta property="og:description"
+        content="Explora el catálogo oficial de producciones musicales, fichas técnicas, licenciamiento comercial y el panel interno de gestión de inventario.">
+        
+    <meta property="og:url" content="https://camilorv21.github.io/HTML/">
+    <!-- Reemplaza con la URL absoluta de tu imagen de vista previa (1200x630 px) -->
+    <meta property="og:image" content="https://camilorv21.github.io/HTML/img/og-estudio-musical.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt"
+        content="Interfaz corporativa de presentación y gestión de inventario de pistas musicales">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Organización y Catálogo de Pistas | Productor Musical">
+    <meta name="twitter:description"
+        content="Explora el catálogo oficial de producciones musicales, fichas técnicas, licenciamiento comercial y el panel interno de gestión de inventario.">
+    <meta name="twitter:image" content="https://camilorv21.github.io/HTML/img/og-estudio-musical.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===================================================================
+       HEADER FIJO CON NAVEGACIÓN Y SWITCHER DE MODO
+       =================================================================== -->
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="brand-mark" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="9" width="2.4" height="6" rx="1.2" fill="#C9A86A" />
+                        <rect x="7.8" y="5" width="2.4" height="14" rx="1.2" fill="#F5F3EE" />
+                        <rect x="12.6" y="7.5" width="2.4" height="9" rx="1.2" fill="#C9A86A" />
+                        <rect x="17.4" y="4" width="2.4" height="16" rx="1.2" fill="#C9A86A" fill-opacity="0.7" />
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h1 id="headerBrandName">[Nombre del Estudio / Productor]</h1>
+                    <p id="headerBrandSub">Organización &amp; Catálogo de Producción</p>
+                </div>
+            </div>
+
+            <nav aria-label="Selector de vista principal">
+                <div class="mode-switcher" role="tablist">
+                    <button type="button" class="mode-btn" id="tabPublicMode" role="tab" aria-selected="true"
+                        aria-controls="publicView">
+                        Vista Pública
+                    </button>
+                    <button type="button" class="mode-btn" id="tabAdminMode" role="tab" aria-selected="false"
+                        aria-controls="adminView">
+                        Gestión Interna
+                    </button>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="btn btn-ghost btn-sm" id="btnOpenBrandModal"
+                    aria-label="Editar perfil del estudio">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        aria-hidden="true">
+                        <path d="M12 20h9" />
+                        <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                    </svg>
+                    <span>Perfil del Estudio</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="mainContent">
+        <!-- =================================================================
+         MODO 1: VISTA PÚBLICA (PRESENTACIÓN EMPRESARIAL)
+         ================================================================= -->
+        <section id="publicView" class="view-panel active" role="tabpanel" aria-labelledby="tabPublicMode">
+            <!-- HERO CORPORATIVO -->
+            <div class="hero">
+                <div class="container hero-grid">
+                    <div>
+                        <div class="hero-eyebrow">
+                            <span class="template-pill">
+                                <span class="badge-dot"></span>
+                                Plantilla Editable — Catálogo de Ejemplo
+                            </span>
+                        </div>
+                        <h2 class="hero-title">
+                            Dirección sonora y catálogo musical con <span>estándar ejecutivo.</span>
+                        </h2>
+                        <p class="hero-desc" id="heroBrandDesc">
+                            Plataforma corporativa para organizar, documentar y licenciar producciones musicales
+                            originales. Diseñada para artistas independientes, sellos discográficos, agencias creativas
+                            y proyectos audiovisuales que exigen orden técnico y claridad comercial.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="#publicCatalogSection" class="btn btn-primary">
+                                Explorar Catálogo
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" aria-hidden="true">
+                                    <path d="M5 12h14M13 5l7 7-7 7" />
+                                </svg>
+                            </a>
+                            <button type="button" class="btn btn-secondary" id="btnHeroQuote">
+                                Solicitar Cotización
+                            </button>
+                        </div>
+                    </div>
+
+                    <aside class="hero-summary" aria-label="Indicadores en vivo del catálogo">
+                        <div class="hero-summary-title">
+                            <span>Resumen del Inventario</span>
+                            <span class="tabular">EN VIVO</span>
+                        </div>
+                        <div class="hero-stat-list">
+                            <div class="hero-stat-item">
+                                <span class="hero-stat-label">Pistas disponibles para licencia</span>
+                                <span class="hero-stat-value tabular" id="heroAvailableCount">0</span>
+                            </div>
+                            <div class="hero-stat-item">
+                                <span class="hero-stat-label">Géneros activos en catálogo</span>
+                                <span class="hero-stat-value tabular" id="heroGenresCount">0</span>
+                            </div>
+                            <div class="hero-stat-item">
+                                <span class="hero-stat-label">Producciones con Stems listos</span>
+                                <span class="hero-stat-value tabular" id="heroStemsCount">0</span>
+                            </div>
+                        </div>
+                        <p class="demo-disclaimer">
+                            * Los registros iniciales son datos de demostración editables y reemplazables desde la
+                            pestaña <strong>Gestión Interna</strong>.
+                        </p>
+                    </aside>
+                </div>
+            </div>
+
+            <!-- ESTRUCTURA Y ORGANIZACIÓN -->
+            <section class="section" aria-labelledby="structureTitle">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-kicker">Metodología de Trabajo</span>
+                        <h2 class="section-title" id="structureTitle">Estructura y Organización del Catálogo</h2>
+                        <p class="section-subtitle">
+                            Cada obra del inventario sigue un protocolo interno de clasificación, control de versiones y
+                            documentación comercial para agilizar entregas y licenciamientos.
+                        </p>
+                    </div>
+
+                    <div class="pillars-grid">
+                        <article class="pillar-card">
+                            <span class="pillar-index tabular">01</span>
+                            <h3>Control de Versiones y Stems</h3>
+                            <p>Registro trazable de WAV masterizado, pista instrumental, multipistas (Stems) y versiones
+                                de referencia con numeración de versión.</p>
+                        </article>
+                        <article class="pillar-card">
+                            <span class="pillar-index tabular">02</span>
+                            <h3>Gestión de Derechos y Splits</h3>
+                            <p>Documentación clara de porcentajes de regalías, códigos internos, referencias de registro
+                                (ISRC opcional) y asignaciones por cliente.</p>
+                        </article>
+                        <article class="pillar-card">
+                            <span class="pillar-index tabular">03</span>
+                            <h3>Clasificación Técnica</h3>
+                            <p>Catalogación estandarizada por género, mood, BPM exacto, tonalidad musical, duración y
+                                disponibilidad comercial inmediata.</p>
+                        </article>
+                        <article class="pillar-card">
+                            <span class="pillar-index tabular">04</span>
+                            <h3>Licenciamiento y Sincronización</h3>
+                            <p>Modelos flexibles para lanzamientos comerciales, adquisición exclusiva o producción a
+                                medida para proyectos audiovisuales.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CATÁLOGO PÚBLICO -->
+            <section class="section" id="publicCatalogSection" aria-labelledby="publicCatalogTitle"
+                style="border-top: 1px solid var(--border-subtle);">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-kicker">Selección Disponible</span>
+                        <h2 class="section-title" id="publicCatalogTitle">Catálogo Público de Pistas</h2>
+                        <p class="section-subtitle">
+                            Escucha una vista previa sintetizada acorde al BPM y tonalidad de cada registro (vía Web
+                            Audio API, sin archivos externos) y consulta su ficha técnica.
+                        </p>
+                    </div>
+
+                    <div class="filter-bar" role="region" aria-label="Filtros del catálogo público">
+                        <div class="search-wrap">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" aria-hidden="true">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.3-4.3" />
+                            </svg>
+                            <input type="search" id="pubSearch" class="input-field"
+                                placeholder="Buscar por título, código, mood..."
+                                aria-label="Buscar pistas en el catálogo público" />
+                        </div>
+
+                        <select id="pubGenreFilter" class="select-field" aria-label="Filtrar por género">
+                            <option value="all">Todos los géneros</option>
+                        </select>
+
+                        <select id="pubStatusFilter" class="select-field" aria-label="Filtrar por disponibilidad">
+                            <option value="all">Todos los estados</option>
+                            <option value="Disponible">Disponible</option>
+                            <option value="En Negociación">En Negociación</option>
+                            <option value="Exclusiva">Exclusiva</option>
+                        </select>
+
+                        <select id="pubSort" class="select-field" aria-label="Ordenar pistas">
+                            <option value="code">Orden: Código</option>
+                            <option value="bpm_asc">BPM: Menor a mayor</option>
+                            <option value="bpm_desc">BPM: Mayor a menor</option>
+                            <option value="price_asc">Precio: Menor a mayor</option>
+                            <option value="price_desc">Precio: Mayor a menor</option>
+                        </select>
+
+                        <div class="view-toggle" role="group" aria-label="Cambiar vista de catálogo">
+                            <button type="button" id="btnViewGrid" class="active" aria-label="Vista en cuadrícula"
+                                aria-pressed="true">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7" />
+                                    <rect x="14" y="3" width="7" height="7" />
+                                    <rect x="3" y="14" width="7" height="7" />
+                                    <rect x="14" y="14" width="7" height="7" />
+                                </svg>
+                            </button>
+                            <button type="button" id="btnViewList" aria-label="Vista en lista compacta"
+                                aria-pressed="false">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="8" y1="6" x2="21" y2="6" />
+                                    <line x1="8" y1="12" x2="21" y2="12" />
+                                    <line x1="8" y1="18" x2="21" y2="18" />
+                                    <line x1="3" y1="6" x2="3.01" y2="6" />
+                                    <line x1="3" y1="12" x2="3.01" y2="12" />
+                                    <line x1="3" y1="18" x2="3.01" y2="18" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="publicCatalogContainer" class="catalog-grid"></div>
+                </div>
+            </section>
+
+            <!-- MODELOS DE LICENCIAMIENTO -->
+            <section class="section" aria-labelledby="licensingTitle"
+                style="border-top: 1px solid var(--border-subtle);">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-kicker">Estructura Comercial</span>
+                        <h2 class="section-title" id="licensingTitle">Modelos de Licenciamiento y Servicios</h2>
+                        <p class="section-subtitle">
+                            Esquemas de referencia configurables según el alcance del proyecto, territorio y uso
+                            comercial.
+                        </p>
+                    </div>
+
+                    <div class="licensing-grid">
+                        <article class="plan-card">
+                            <h3 class="plan-title">Licencia Comercial / Leasing</h3>
+                            <div class="plan-price tabular">
+                                Desde $150 USD
+                                <span>Tarifa de referencia editable según alcance</span>
+                            </div>
+                            <ul class="plan-features">
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Archivo WAV Masterizado (24-bit)</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Pista instrumental sin etiquetas</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Derechos no exclusivos por periodo definido</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Acuerdo de splits documentado</li>
+                            </ul>
+                            <button type="button" class="btn btn-secondary"
+                                data-quote-plan="Licencia Comercial / Leasing">Solicitar información</button>
+                        </article>
+
+                        <article class="plan-card featured">
+                            <span class="template-pill" style="align-self: flex-start;">Uso Prioritario</span>
+                            <h3 class="plan-title">Licencia Exclusiva</h3>
+                            <div class="plan-price tabular">
+                                Desde $850 USD
+                                <span>Tarifa de referencia editable según obra</span>
+                            </div>
+                            <ul class="plan-features">
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> WAV Masterizado + Multipistas (Stems)</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Retiro inmediato de la pista del catálogo público</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Cesión exclusiva según contrato comercial</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Ficha técnica y registro interno actualizados</li>
+                            </ul>
+                            <button type="button" class="btn btn-primary" data-quote-plan="Licencia Exclusiva">Consultar
+                                exclusividad</button>
+                        </article>
+
+                        <article class="plan-card">
+                            <h3 class="plan-title">Producción a Medida / Sync</h3>
+                            <div class="plan-price tabular">
+                                A cotizar
+                                <span>Según briefing, tiempos y entregables</span>
+                            </div>
+                            <ul class="plan-features">
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Composición y diseño sonoro desde cero</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Ediciones para publicidad, cine o contenido</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Entrega de Stems organizados por grupo</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 6 9 17l-5-5" />
+                                    </svg> Revisiones estructuradas bajo calendario</li>
+                            </ul>
+                            <button type="button" class="btn btn-secondary"
+                                data-quote-plan="Producción a Medida / Sync">Iniciar briefing</button>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACTO CORPORATIVO -->
+            <section class="section" id="contactSection" aria-labelledby="contactTitle"
+                style="border-top: 1px solid var(--border-subtle);">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-kicker">Atención Comercial</span>
+                        <h2 class="section-title" id="contactTitle">Contacto Corporativo / Solicitud de Briefing</h2>
+                        <p class="section-subtitle">
+                            Completa el formulario para generar un resumen estructurado listo para copiar y enviar por
+                            correo (<span id="contactEmailDisplay">contacto@estudio-ejemplo.com</span>). Esta plantilla
+                            funciona 100% en el navegador sin servidor externo.
+                        </p>
+                    </div>
+
+                    <div class="contact-grid">
+                        <form id="briefForm" class="surface-card" style="padding: 1.75rem;" novalidate>
+                            <div class="form-grid form-grid-2">
+                                <div class="form-group">
+                                    <label class="form-label" for="briefName">Nombre / Organización *</label>
+                                    <input type="text" id="briefName" class="input-field"
+                                        placeholder="Ej. Agencia / Artista" required />
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="briefEmail">Correo electrónico *</label>
+                                    <input type="email" id="briefEmail" class="input-field"
+                                        placeholder="correo@empresa.com" required />
+                                </div>
+                            </div>
+
+                            <div class="form-grid form-grid-2" style="margin-top: 1rem;">
+                                <div class="form-group">
+                                    <label class="form-label" for="briefType">Tipo de solicitud</label>
+                                    <select id="briefType" class="select-field">
+                                        <option value="Licencia Comercial / Leasing">Licencia Comercial / Leasing
+                                        </option>
+                                        <option value="Licencia Exclusiva">Licencia Exclusiva</option>
+                                        <option value="Producción a Medida / Sync">Producción a Medida / Sync</option>
+                                        <option value="Consulta de Catálogo">Consulta de Catálogo</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="briefTrack">Pista de interés (opcional)</label>
+                                    <input type="text" id="briefTrack" class="input-field"
+                                        placeholder="Ej. CAT-001 — Horizonte Nocturno" />
+                                </div>
+                            </div>
+
+                            <div class="form-group" style="margin-top: 1rem;">
+                                <label class="form-label" for="briefNotes">Detalles del proyecto / Uso previsto
+                                    *</label>
+                                <textarea id="briefNotes" class="textarea-field" rows="4"
+                                    placeholder="Indica territorio, fechas estimadas, entregables requeridos (WAV/Stems) o referencias..."
+                                    required></textarea>
+                            </div>
+
+                            <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                                <button type="submit" class="btn btn-primary">Generar resumen de solicitud</button>
+                                <button type="reset" class="btn btn-ghost">Limpiar</button>
+                            </div>
+                        </form>
+
+                        <div class="brief-preview">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <strong style="font-size: 0.85rem; color: var(--text-primary);">Resumen
+                                    Estructurado</strong>
+                                <button type="button" class="btn btn-secondary btn-sm" id="btnCopyBrief">Copiar
+                                    texto</button>
+                            </div>
+                            <div id="briefOutput" class="brief-output">Completa y envía el formulario para generar el
+                                mensaje corporativo listo para copiar al portapapeles.</div>
+                            <p class="demo-disclaimer" style="margin-top: 0;">
+                                Nota: No se transmiten datos a servidores externos. Usa el botón "Copiar texto" para
+                                enviarlo por tu canal de correo o mensajería habitual.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- =================================================================
+         MODO 2: GESTIÓN INTERNA (INVENTARIO Y CONTROL)
+         ================================================================= -->
+        <section id="adminView" class="view-panel" role="tabpanel" aria-labelledby="tabAdminMode">
+            <div class="container">
+                <div class="admin-header">
+                    <div>
+                        <span class="template-pill" style="margin-bottom: 0.65rem;">Panel Ejecutivo — localStorage
+                            Activo</span>
+                        <h2 class="section-title">Gestión Interna de Inventario</h2>
+                        <p class="section-subtitle">Administra códigos internos, versiones, stems, derechos y valoración
+                            estimada del catálogo.</p>
+                    </div>
+                    <button type="button" class="btn btn-primary" id="btnAddTrack">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" aria-hidden="true">
+                            <path d="M12 5v14M5 12h14" />
+                        </svg>
+                        Nueva Pista
+                    </button>
+                </div>
+
+                <!-- KPIs -->
+                <div class="kpi-grid" aria-label="Indicadores clave de inventario">
+                    <div class="kpi-card">
+                        <div class="kpi-label">Total de Pistas</div>
+                        <div class="kpi-value tabular" id="kpiTotal">0</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-label">Disponibles</div>
+                        <div class="kpi-value tabular" id="kpiAvailable" style="color: var(--status-available);">0</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-label">En Negociación</div>
+                        <div class="kpi-value tabular" id="kpiNegotiation" style="color: var(--status-negotiation);">0
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-label">Exclusivas / Licenciadas</div>
+                        <div class="kpi-value tabular" id="kpiExclusive" style="color: var(--status-exclusive);">0</div>
+                    </div>
+                    <div class="kpi-card accent">
+                        <div class="kpi-label">Valor Estimado (USD)</div>
+                        <div class="kpi-value tabular" id="kpiValue">$0</div>
+                    </div>
+                </div>
+
+                <!-- Barra de herramientas administrativa -->
+                <div class="filter-bar" role="region" aria-label="Herramientas de administración">
+                    <div class="search-wrap">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="m21 21-4.3-4.3" />
+                        </svg>
+                        <input type="search" id="adminSearch" class="input-field"
+                            placeholder="Buscar código, título, cliente o ISRC..."
+                            aria-label="Buscar en inventario interno" />
+                    </div>
+
+                    <select id="adminGenreFilter" class="select-field" aria-label="Filtrar por género">
+                        <option value="all">Género: Todos</option>
+                    </select>
+
+                    <select id="adminStatusFilter" class="select-field" aria-label="Filtrar por estado">
+                        <option value="all">Estado: Todos</option>
+                        <option value="Disponible">Disponible</option>
+                        <option value="En Negociación">En Negociación</option>
+                        <option value="Exclusiva">Exclusiva</option>
+                        <option value="Borrador">Borrador</option>
+                    </select>
+
+                    <select id="adminStemsFilter" class="select-field" aria-label="Filtrar por disponibilidad de Stems">
+                        <option value="all">Stems: Todos</option>
+                        <option value="yes">Con Stems listos</option>
+                        <option value="no">Sin Stems</option>
+                    </select>
+
+                    <select id="adminSort" class="select-field" aria-label="Ordenar tabla">
+                        <option value="code">Orden: Código</option>
+                        <option value="title">Título (A–Z)</option>
+                        <option value="bpm_desc">BPM (Mayor a menor)</option>
+                        <option value="price_desc">Precio (Mayor a menor)</option>
+                    </select>
+                </div>
+
+                <div class="admin-toolbar">
+                    <span style="font-size: 0.8rem; color: var(--text-secondary);" id="adminCountLabel">Mostrando 0
+                        registros</span>
+                    <div class="toolbar-group">
+                        <button type="button" class="btn btn-secondary btn-sm" id="btnExportCSV">Exportar CSV</button>
+                        <button type="button" class="btn btn-secondary btn-sm" id="btnExportJSON">Exportar JSON</button>
+                        <label class="btn btn-secondary btn-sm" style="cursor: pointer;">
+                            Importar JSON
+                            <input type="file" id="importJsonInput" accept="application/json" class="sr-only" />
+                        </label>
+                        <button type="button" class="btn btn-ghost btn-sm" id="btnRestoreDemo">Restaurar demo</button>
+                    </div>
+                </div>
+
+                <!-- Tabla responsiva -->
+                <div class="table-wrapper">
+                    <table aria-label="Tabla de inventario de pistas">
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Título / Referencia</th>
+                                <th>Género</th>
+                                <th>BPM / Key</th>
+                                <th>Duración</th>
+                                <th>Estado</th>
+                                <th>Entregables</th>
+                                <th>Precio</th>
+                                <th style="text-align: right;">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong id="footerBrandName" style="color: var(--text-primary);">[Nombre del Estudio /
+                    Productor]</strong> — Plantilla editable de organización y presentación de catálogo musical.
+            </div>
+            <div>
+                Datos almacenados localmente en tu navegador (localStorage). Sin dependencias externas críticas.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================
+       REPRODUCTOR PERSISTENTE INFERIOR (AUDIO DOCK)
+       =================================================================== -->
+    <div id="audioDock" class="audio-dock" role="region" aria-label="Reproductor de vista previa">
+        <div class="dock-inner">
+            <div class="dock-track-info">
+                <div class="dock-track-title" id="dockTitle">—</div>
+                <div class="dock-track-meta tabular" id="dockMeta">—</div>
+            </div>
+
+            <div class="dock-controls">
+                <div class="dock-buttons">
+                    <button type="button" class="btn-icon" id="dockPrev" aria-label="Pista anterior">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6 6h2v12H6zm3.5 6 8.5 6V6z" />
+                        </svg>
+                    </button>
+                    <button type="button" class="dock-play-main" id="dockPlayPause" aria-label="Reproducir o pausar">
+                        <svg id="dockPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </button>
+                    <button type="button" class="btn-icon" id="dockNext" aria-label="Siguiente pista">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="dock-progress-wrap tabular">
+                    <span id="dockTimeCurrent">0:00</span>
+                    <div class="dock-progress-bar">
+                        <div class="dock-progress-fill" id="dockProgressFill"></div>
+                    </div>
+                    <span>0:16</span>
+                </div>
+            </div>
+
+            <div class="dock-volume">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                </svg>
+                <input type="range" id="dockVolume" min="0" max="1" step="0.05" value="0.5"
+                    aria-label="Control de volumen" />
+            </div>
+
+            <button type="button" class="btn-icon" id="dockClose" aria-label="Cerrar reproductor">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+       MODAL: CREAR / EDITAR PISTA
+       =================================================================== -->
+    <div class="modal-backdrop" id="trackModal" role="dialog" aria-modal="true" aria-labelledby="trackModalTitle">
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h2 id="trackModalTitle">Registrar Nueva Pista</h2>
+                <button type="button" class="btn-icon" data-close-modal="trackModal" aria-label="Cerrar ventana">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <form id="trackForm">
+                <div class="modal-body">
+                    <input type="hidden" id="trackId" />
+
+                    <div class="modal-tabs" role="tablist" aria-label="Secciones de la pista">
+                        <button type="button" class="tab-btn" role="tab" aria-selected="true"
+                            data-modal-tab="tabMain">Datos Principales</button>
+                        <button type="button" class="tab-btn" role="tab" aria-selected="false"
+                            data-modal-tab="tabTech">Control Técnico</button>
+                        <button type="button" class="tab-btn" role="tab" aria-selected="false"
+                            data-modal-tab="tabLegal">Legal y Notas</button>
+                    </div>
+
+                    <!-- Pestaña 1 -->
+                    <div class="tab-panel active" id="tabMain" role="tabpanel">
+                        <div class="form-grid form-grid-2">
+                            <div class="form-group">
+                                <label class="form-label" for="fCode">Código interno *</label>
+                                <input type="text" id="fCode" class="input-field tabular" placeholder="CAT-009"
+                                    required />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="fTitle">Título de la pista *</label>
+                                <input type="text" id="fTitle" class="input-field" placeholder="Nombre de la obra"
+                                    required />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="fGenre">Género *</label>
+                                <select id="fGenre" class="select-field" required>
+                                    <option value="Urbano / Reggaetón">Urbano / Reggaetón</option>
+                                    <option value="Pop Electrónico">Pop Electrónico</option>
+                                    <option value="Hip-Hop / Trap">Hip-Hop / Trap</option>
+                                    <option value="R&B">R&B</option>
+                                    <option value="Cinematográfico / Sync">Cinematográfico / Sync</option>
+                                    <option value="Afrobeat">Afrobeat</option>
+                                    <option value="Otro">Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="fMood">Subgénero / Mood</label>
+                                <input type="text" id="fMood" class="input-field"
+                                    placeholder="Ej. Nocturno, Elegante, Enérgico" />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="fBpm">BPM *</label>
+                                <input type="number" id="fBpm" class="input-field tabular" min="50" max="220"
+                                    value="100" required />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="fKey">Tonalidad musical *</label>
+                                <select id="fKey" class="select-field">
+                                    <option value="Am">Am</option>
+                                    <option value="Fm">Fm</option>
+                                    <option value="Dm">Dm</option>
+                                    <option value="Cm">Cm</option>
+                                    <option value="Gm">Gm</option>
+                                    <option value="Em">Em</option>
+                                    <option value="C">C</option>
+                                    <option value="G">G</option>
+                                    <option value="F">F</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="fDuration">Duración *</label>
+                                <input type="text" id="fDuration" class="input-field tabular" placeholder="3:12"
+                                    required />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="fPrice">Precio estimado (USD) *</label>
+                                <input type="number" id="fPrice" class="input-field tabular" min="0" step="10"
+                                    value="300" required />
+                            </div>
+                            <div class="form-group" style="grid-column: 1 / -1;">
+                                <label class="form-label" for="fStatus">Estado comercial</label>
+                                <select id="fStatus" class="select-field">
+                                    <option value="Disponible">Disponible</option>
+                                    <option value="En Negociación">En Negociación</option>
+                                    <option value="Exclusiva">Exclusiva</option>
+                                    <option value="Borrador">Borrador</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pestaña 2 -->
+                    <div class="tab-panel" id="tabTech" role="tabpanel">
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <label class="form-label" for="fVersion">Versión actual del archivo</label>
+                            <input type="text" id="fVersion" class="input-field tabular" placeholder="v1.0" />
+                        </div>
+                        <label class="form-label" style="margin-bottom: 0.5rem; display: block;">Archivos y entregables
+                            listos</label>
+                        <div class="checkbox-grid">
+                            <label class="check-card"><input type="checkbox" id="fWav" /> WAV Masterizado</label>
+                            <label class="check-card"><input type="checkbox" id="fInst" /> Pista Instrumental</label>
+                            <label class="check-card"><input type="checkbox" id="fStems" /> Stems / Multipistas</label>
+                            <label class="check-card"><input type="checkbox" id="fAcapella" /> Acapella /
+                                Referencia</label>
+                        </div>
+                    </div>
+
+                    <!-- Pestaña 3 -->
+                    <div class="tab-panel" id="tabLegal" role="tabpanel">
+                        <div class="form-grid form-grid-2">
+                            <div class="form-group">
+                                <label class="form-label" for="fIsrc">ISRC / Registro (opcional)</label>
+                                <input type="text" id="fIsrc" class="input-field tabular"
+                                    placeholder="Ej. pendiente de registro" />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="fClient">Cliente / Proyecto asignado</label>
+                                <input type="text" id="fClient" class="input-field" placeholder="Opcional" />
+                            </div>
+                        </div>
+                        <div class="form-group" style="margin-top: 1rem;">
+                            <label class="form-label" for="fSplits">Splits / Porcentajes de regalías</label>
+                            <input type="text" id="fSplits" class="input-field"
+                                placeholder="Ej. 50% Productor / 50% Coautor" />
+                        </div>
+                        <div class="form-group" style="margin-top: 1rem;">
+                            <label class="form-label" for="fNotes">Notas internas y comentarios</label>
+                            <textarea id="fNotes" class="textarea-field" rows="3"
+                                placeholder="Detalles técnicos, referencias de mezcla, observaciones de licencia..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-ghost" data-close-modal="trackModal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Guardar en catálogo</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+       MODAL: FICHA TÉCNICA EMPRESARIAL
+       =================================================================== -->
+    <div class="modal-backdrop" id="specModal" role="dialog" aria-modal="true" aria-labelledby="specModalTitle">
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h2 id="specModalTitle">Ficha Técnica Empresarial</h2>
+                <button type="button" class="btn-icon" data-close-modal="specModal" aria-label="Cerrar ficha técnica">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body" id="specModalBody"></div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" id="btnCopySpec">Copiar ficha resumida</button>
+                <button type="button" class="btn btn-primary" id="btnSpecQuote">Solicitar licencia</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+       MODAL: PERFIL DEL ESTUDIO
+       =================================================================== -->
+    <div class="modal-backdrop" id="brandModal" role="dialog" aria-modal="true" aria-labelledby="brandModalTitle">
+        <div class="modal-dialog modal-sm">
+            <div class="modal-header">
+                <h2 id="brandModalTitle">Editar Perfil del Estudio</h2>
+                <button type="button" class="btn-icon" data-close-modal="brandModal" aria-label="Cerrar configuración">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <form id="brandForm">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label class="form-label" for="bName">Nombre de la organización / productor</label>
+                        <input type="text" id="bName" class="input-field" required />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="bSub">Subtítulo corporativo</label>
+                        <input type="text" id="bSub" class="input-field" required />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="bEmail">Correo de contacto comercial</label>
+                        <input type="email" id="bEmail" class="input-field" required />
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-ghost" data-close-modal="brandModal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Guardar perfil</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+       MODAL: CONFIRMACIÓN DE ELIMINACIÓN (SIN ALERT/CONFIRM)
+       =================================================================== -->
+    <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+        <div class="modal-dialog modal-sm">
+            <div class="modal-header">
+                <h2 id="confirmModalTitle">Confirmar acción</h2>
+                <button type="button" class="btn-icon" data-close-modal="confirmModal" aria-label="Cancelar">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p id="confirmModalMessage" style="font-size: 0.9rem; color: var(--text-secondary);">¿Seguro que deseas
+                    continuar?</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-ghost" data-close-modal="confirmModal">Cancelar</button>
+                <button type="button" class="btn btn-danger" id="btnConfirmOk">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTENEDOR DE NOTIFICACIONES TOAST -->
+    <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
